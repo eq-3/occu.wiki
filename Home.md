@@ -6,4 +6,4 @@ Modules:
 * HS485D
 * WebUI
 * HMServer
-* Tools
+* [Tools](https://github.com/eq-3/occu/wiki/Tools)
