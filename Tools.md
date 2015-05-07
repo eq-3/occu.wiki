@@ -30,4 +30,5 @@ Beispiele:
 
 `eq3configcmd  update-coprocessor -p /dev/ttyAMA0  -c -v -d /opt/hm/firmware`
 * HM-MOD-UART Seriennummer abfragen:
+
 `eq3configcmd  update-coprocessor -p /dev/ttyAMA0  -c -se  -d /opt/hm/firmware`
