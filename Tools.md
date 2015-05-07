@@ -26,6 +26,10 @@ Mit dem Programm eq3configcmd können verschieden Kommandos ausgeführt werden. 
 `root@raspberrypi:`
 
 Beispiele:
+* HM-MOD-UART Firmware Update durchführen
+
+`eq3configcmd  update-coprocessor -p /dev/ttyAMA0  -c -u  -d /opt/hm/firmware`
+
 * HM-MOD-UART Version abfragen:
 
 `eq3configcmd  update-coprocessor -p /dev/ttyAMA0  -c -v -d /opt/hm/firmware`
