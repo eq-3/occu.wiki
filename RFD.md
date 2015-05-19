@@ -8,3 +8,4 @@ Possible values:
 
 #### Log Filename
 
+#### User Firmware Dir
